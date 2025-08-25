@@ -1,0 +1,12 @@
+streamlit
+pandas
+plotly
+watchdog
+selenium
+webdriver-manager
+pytesseract
+Pillow
+python-whois
+pythonwhois
+requests
+tldextract
